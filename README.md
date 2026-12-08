@@ -4,7 +4,7 @@ An interactive **Mobile Sales Dashboard** built using Microsoft Power BI to anal
 
 ## 📸 Dashboard Preview
 
-![Mobile Sales Dashboard](Mobile_Sales_Dashboard.webp)
+![Mobile Sales Dashboard](Mobile_sales_interactive_dashboard 2.png)
 
 ## 📊 Dashboard Highlights
 
